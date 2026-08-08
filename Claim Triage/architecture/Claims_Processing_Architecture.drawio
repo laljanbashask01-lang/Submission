@@ -1,0 +1,478 @@
+<mxfile host="app.diagrams.net" agent="Copilot">
+  <diagram id="claims-mcp" name="Agentic AI MCP Architecture">
+    <mxGraphModel dx="1935" dy="1128" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1800" math="0" shadow="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;strokeColor=none;fillColor=none;" value="Agentic AI Claims Processing Platform" vertex="1">
+          <mxGeometry height="35" width="550" x="700" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="azure-cloud" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#F0F8FF;strokeColor=#0078D4;strokeWidth=3;dashed=1;arcSize=2;shadow=0;" value="" vertex="1">
+          <mxGeometry height="1510" width="1900" x="30" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="azure-badge" parent="1" style="label;whiteSpace=wrap;fillColor=#0078D4;fontColor=#FFFFFF;fontSize=12;fontStyle=1;rounded=1;arcSize=30;strokeColor=none;spacingLeft=5;spacingRight=5;" value="  AZURE CLOUD  " vertex="1">
+          <mxGeometry height="25" width="130" x="45" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="src-email" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/general/Resource_Groups.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;" value="Email" vertex="1">
+          <mxGeometry height="40" width="40" x="60" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="src-portal" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/app_services/App_Services.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;" value="Web Portal" vertex="1">
+          <mxGeometry height="40" width="40" x="60" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="src-api" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/integration/API_Management_Services.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;" value="Partner API" vertex="1">
+          <mxGeometry height="40" width="40" x="60" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="src-broker" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/general/User_Resource.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;" value="Broker" vertex="1">
+          <mxGeometry height="40" width="40" x="60" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="src-phone" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/iot/Communication_Services.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;" value="Phone/IVR" vertex="1">
+          <mxGeometry height="40" width="40" x="60" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="gateway-box" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#E3F2FD;strokeColor=#1565C0;strokeWidth=2;arcSize=8;" value="" vertex="1">
+          <mxGeometry height="470" width="150" x="150" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="gateway-title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#1565C0;" value="INGESTION" vertex="1">
+          <mxGeometry height="20" width="110" x="175" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="apim-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/integration/API_Management_Services.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;" value="API&#xa;Management" vertex="1">
+          <mxGeometry height="48" width="48" x="205" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sbus-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/integration/Service_Bus.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;" value="Service Bus" vertex="1">
+          <mxGeometry height="48" width="48" x="205" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="egrid-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/integration/Event_Grid_Domains.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;" value="Event Grid" vertex="1">
+          <mxGeometry height="48" width="48" x="205" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="func-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/compute/Function_Apps.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;" value="Functions&#xa;(Trigger)" vertex="1">
+          <mxGeometry height="48" width="48" x="205" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" edge="1" parent="1" source="src-email" style="exitX=1;exitY=0.5;entryX=0;entryY=0.15;strokeColor=#9673a6;strokeWidth=1.5;endArrow=block;endFill=1;" target="gateway-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" edge="1" parent="1" source="src-portal" style="exitX=1;exitY=0.5;entryX=0;entryY=0.3;strokeColor=#9673a6;strokeWidth=1.5;endArrow=block;endFill=1;" target="gateway-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" edge="1" parent="1" source="src-api" style="exitX=1;exitY=0.5;entryX=0;entryY=0.47;strokeColor=#9673a6;strokeWidth=1.5;endArrow=block;endFill=1;" target="gateway-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" edge="1" parent="1" source="src-broker" style="exitX=1;exitY=0.5;entryX=0;entryY=0.63;strokeColor=#9673a6;strokeWidth=1.5;endArrow=block;endFill=1;" target="gateway-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" edge="1" parent="1" source="src-phone" style="exitX=1;exitY=0.5;entryX=0;entryY=0.8;strokeColor=#9673a6;strokeWidth=1.5;endArrow=block;endFill=1;" target="gateway-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="core-hub" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=3;arcSize=5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="490" width="820" x="380" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="core-title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#1B5E20;" value="AGENTIC AI CORE" vertex="1">
+          <mxGeometry height="25" width="160" x="680" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="gpt-box" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#10A37F;strokeColor=#0D8C6D;strokeWidth=2;arcSize=15;shadow=1;" value="" vertex="1">
+          <mxGeometry height="70" width="280" x="620" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="gpt-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/ai_machine_learning/Cognitive_Services.svg;" value="" vertex="1">
+          <mxGeometry height="45" width="45" x="635" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="gpt-label" parent="1" style="text;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#FFFFFF;spacingLeft=5;" value="Azure OpenAI  -  GPT-5.1&#xa;Foundation LLM (Reasoning Engine)" vertex="1">
+          <mxGeometry height="50" width="210" x="685" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="supervisor-box" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#1B5E20;strokeColor=#0D3B11;strokeWidth=3;shadow=1;" value="" vertex="1">
+          <mxGeometry height="100" width="180" x="670" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="supervisor-label" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#FFFFFF;" value="SUPERVISOR&#xa;AGENT&#xa;(Orchestrator)" vertex="1">
+          <mxGeometry height="60" width="130" x="695" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="gpt-to-sup" edge="1" parent="1" source="gpt-box" style="exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#10A37F;strokeWidth=2.5;endArrow=block;endFill=1;" target="supervisor-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-box" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C8E6C9;strokeColor=#2E7D32;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="100" width="200" x="420" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/databases/Azure_Cosmos_DB.svg;" value="" vertex="1">
+          <mxGeometry height="35" width="35" x="430" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-label" parent="1" style="text;align=left;verticalAlign=top;fontSize=9;spacingLeft=3;spacingTop=2;" value="AGENT MEMORY&#xa;- Short-term (session)&#xa;- Long-term (patterns)&#xa;- Episodic (decisions)&#xa;- Vector store (RAG)" vertex="1">
+          <mxGeometry height="85" width="140" x="468" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="planner-box" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C8E6C9;strokeColor=#2E7D32;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="100" width="200" x="900" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="planner-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/ai_machine_learning/Cognitive_Services.svg;" value="" vertex="1">
+          <mxGeometry height="35" width="35" x="910" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="planner-label" parent="1" style="text;align=left;verticalAlign=top;fontSize=9;spacingLeft=3;spacingTop=2;" value="PLANNING ENGINE&#xa;- ReAct reasoning&#xa;- Task decomposition&#xa;- Tool selection&#xa;- Retry / fallback logic" vertex="1">
+          <mxGeometry height="85" width="145" x="948" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-mem" edge="1" parent="1" source="supervisor-box" style="exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#2E7D32;strokeWidth=2;endArrow=block;endFill=1;startArrow=block;startFill=1;" target="memory-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-plan" edge="1" parent="1" source="supervisor-box" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#2E7D32;strokeWidth=2;endArrow=block;endFill=1;startArrow=block;startFill=1;" target="planner-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="agents-row" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#E65100;" value="SPECIALIST AI AGENTS" vertex="1">
+          <mxGeometry height="20" width="200" x="640" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="ag-intake" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=9;fontStyle=1;" value="Intake&#xa;Agent" vertex="1">
+          <mxGeometry height="55" width="80" x="400" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ag-policy" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=9;fontStyle=1;" value="Policy&#xa;Agent" vertex="1">
+          <mxGeometry height="55" width="80" x="500" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ag-enrich" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=9;fontStyle=1;" value="Enrichment&#xa;Agent" vertex="1">
+          <mxGeometry height="55" width="80" x="600" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ag-fraud" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#FFCDD2;strokeColor=#C62828;strokeWidth=2;fontSize=9;fontStyle=1;" value="Fraud&#xa;Agent" vertex="1">
+          <mxGeometry height="55" width="80" x="700" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ag-risk" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#FFCDD2;strokeColor=#C62828;strokeWidth=2;fontSize=9;fontStyle=1;" value="Risk&#xa;Agent" vertex="1">
+          <mxGeometry height="55" width="80" x="800" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ag-triage" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#F3E5F5;strokeColor=#6A1B9A;strokeWidth=2;fontSize=9;fontStyle=1;" value="Triage&#xa;Agent" vertex="1">
+          <mxGeometry height="55" width="80" x="900" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ag-assign" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#F3E5F5;strokeColor=#6A1B9A;strokeWidth=2;fontSize=9;fontStyle=1;" value="Assignment&#xa;Agent" vertex="1">
+          <mxGeometry height="55" width="80" x="1000" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ag-notify" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=9;fontStyle=1;" value="Notify&#xa;Agent" vertex="1">
+          <mxGeometry height="55" width="80" x="1100" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-ag1" edge="1" parent="1" source="supervisor-box" style="exitX=0.2;exitY=1;entryX=0.5;entryY=0;strokeColor=#1B5E20;strokeWidth=1.5;endArrow=block;endFill=1;curved=1;" target="ag-intake">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-ag2" edge="1" parent="1" source="supervisor-box" style="exitX=0.3;exitY=1;entryX=0.5;entryY=0;strokeColor=#1B5E20;strokeWidth=1.5;endArrow=block;endFill=1;curved=1;" target="ag-policy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-ag3" edge="1" parent="1" source="supervisor-box" style="exitX=0.4;exitY=1;entryX=0.5;entryY=0;strokeColor=#1B5E20;strokeWidth=1.5;endArrow=block;endFill=1;curved=1;" target="ag-enrich">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-ag4" edge="1" parent="1" source="supervisor-box" style="exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#1B5E20;strokeWidth=1.5;endArrow=block;endFill=1;curved=1;" target="ag-fraud">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-ag5" edge="1" parent="1" source="supervisor-box" style="exitX=0.6;exitY=1;entryX=0.5;entryY=0;strokeColor=#1B5E20;strokeWidth=1.5;endArrow=block;endFill=1;curved=1;" target="ag-risk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-ag6" edge="1" parent="1" source="supervisor-box" style="exitX=0.7;exitY=1;entryX=0.5;entryY=0;strokeColor=#1B5E20;strokeWidth=1.5;endArrow=block;endFill=1;curved=1;" target="ag-triage">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-ag7" edge="1" parent="1" source="supervisor-box" style="exitX=0.8;exitY=1;entryX=0.5;entryY=0;strokeColor=#1B5E20;strokeWidth=1.5;endArrow=block;endFill=1;curved=1;" target="ag-assign">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sup-ag8" edge="1" parent="1" source="supervisor-box" style="exitX=0.9;exitY=1;entryX=0.5;entryY=0;strokeColor=#1B5E20;strokeWidth=1.5;endArrow=block;endFill=1;curved=1;" target="ag-notify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="af1" edge="1" parent="1" source="ag-intake" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#E65100;strokeWidth=1;endArrow=block;endFill=1;dashed=1;" target="ag-policy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="af2" edge="1" parent="1" source="ag-policy" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#E65100;strokeWidth=1;endArrow=block;endFill=1;dashed=1;" target="ag-enrich">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="af3" edge="1" parent="1" source="ag-enrich" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#C62828;strokeWidth=1;endArrow=block;endFill=1;dashed=1;" target="ag-fraud">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="af4" edge="1" parent="1" source="ag-fraud" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#C62828;strokeWidth=1;endArrow=block;endFill=1;dashed=1;" target="ag-risk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="af5" edge="1" parent="1" source="ag-risk" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#6A1B9A;strokeWidth=1;endArrow=block;endFill=1;dashed=1;" target="ag-triage">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="af6" edge="1" parent="1" source="ag-triage" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#6A1B9A;strokeWidth=1;endArrow=block;endFill=1;dashed=1;" target="ag-assign">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="af7" edge="1" parent="1" source="ag-assign" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#E65100;strokeWidth=1;endArrow=block;endFill=1;dashed=1;" target="ag-notify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="guard-box" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#FFEBEE;strokeColor=#C62828;strokeWidth=2;arcSize=10;" value="" vertex="1">
+          <mxGeometry height="60" width="770" x="410" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="guard-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/security/Azure_Sentinel.svg;" value="" vertex="1">
+          <mxGeometry height="38" width="38" x="420" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="guard-label" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#C62828;spacingLeft=5;" value="GUARDRAILS:  Output Validation  |  Compliance Check  |  PII Redaction  |  Bias Detection  |  Content Safety  |  Explainability" vertex="1">
+          <mxGeometry height="30" width="700" x="462" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="gw-hub-label" parent="1" style="text;align=center;verticalAlign=bottom;fontSize=9;fontStyle=2;fontColor=#1565C0;" value="Claim Events" vertex="1">
+          <mxGeometry height="15" width="90" x="300" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-zone" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#E8EAF6;strokeColor=#283593;strokeWidth=3;arcSize=3;shadow=1;" value="" vertex="1">
+          <mxGeometry height="310" width="1720" x="120" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#1A237E;" value="MODEL CONTEXT PROTOCOL (MCP) LAYER" vertex="1">
+          <mxGeometry height="25" width="360" x="650" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-subtitle" parent="1" style="text;align=center;verticalAlign=middle;fontSize=9;fontStyle=2;fontColor=#3949AB;" value="JSON / listTools / callTool / listResources / readResource / getPrompt / createMessage" vertex="1">
+          <mxGeometry height="15" width="550" x="520" y="822" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp1" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C5CAE9;strokeColor=#3F51B5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="140" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp1-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/databases/SQL_Database.svg;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="150" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp1-title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1A237E;spacingLeft=3;" value="MCP: Duck Creek" vertex="1">
+          <mxGeometry height="20" width="110" x="183" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp1-tools" parent="1" style="text;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;fontFamily=Courier New;spacingLeft=5;spacingTop=2;" value="create_claim()&#xa;get_policy()&#xa;validate_coverage()&#xa;get_billing_status()&#xa;update_claim_status()" vertex="1">
+          <mxGeometry height="75" width="145" x="148" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp2" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C5CAE9;strokeColor=#3F51B5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="320" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp2-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/ai_machine_learning/Cognitive_Services.svg;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="330" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp2-title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1A237E;spacingLeft=3;" value="MCP: Doc Intelligence" vertex="1">
+          <mxGeometry height="20" width="115" x="363" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp2-tools" parent="1" style="text;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;fontFamily=Courier New;spacingLeft=5;spacingTop=2;" value="ocr_extract()&#xa;classify_document()&#xa;extract_fields()&#xa;detect_signatures()&#xa;validate_doc()" vertex="1">
+          <mxGeometry height="75" width="145" x="328" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp3" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#FFCDD2;strokeColor=#C62828;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="500" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp3-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/security/Azure_Sentinel.svg;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="510" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp3-title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#C62828;spacingLeft=3;" value="MCP: Fraud Detection" vertex="1">
+          <mxGeometry height="20" width="115" x="543" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp3-tools" parent="1" style="text;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;fontFamily=Courier New;spacingLeft=5;spacingTop=2;" value="check_indicators()&#xa;semantic_match()&#xa;anomaly_detect()&#xa;network_analysis()&#xa;get_fraud_score()" vertex="1">
+          <mxGeometry height="75" width="145" x="508" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp4" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C5CAE9;strokeColor=#3F51B5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="680" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp4-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/databases/Azure_Cosmos_DB.svg;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="690" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp4-title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1A237E;spacingLeft=3;" value="MCP: Data Store" vertex="1">
+          <mxGeometry height="20" width="105" x="723" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp4-tools" parent="1" style="text;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;fontFamily=Courier New;spacingLeft=5;spacingTop=2;" value="store_document()&#xa;query_claims()&#xa;get_history()&#xa;cache_lookup()&#xa;write_audit_log()" vertex="1">
+          <mxGeometry height="75" width="145" x="688" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp5" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C5CAE9;strokeColor=#3F51B5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="860" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp5-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/general/Globe.svg;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="870" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp5-title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1A237E;spacingLeft=3;" value="MCP: External Data" vertex="1">
+          <mxGeometry height="20" width="110" x="903" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp5-tools" parent="1" style="text;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;fontFamily=Courier New;spacingLeft=5;spacingTop=2;" value="query_police_db()&#xa;get_weather()&#xa;verify_vehicle()&#xa;medical_records()&#xa;credit_check()" vertex="1">
+          <mxGeometry height="75" width="145" x="868" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp6" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C5CAE9;strokeColor=#3F51B5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="1040" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp6-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/iot/Communication_Services.svg;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="1050" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp6-title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1A237E;spacingLeft=3;" value="MCP: Communications" vertex="1">
+          <mxGeometry height="20" width="115" x="1083" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp6-tools" parent="1" style="text;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;fontFamily=Courier New;spacingLeft=5;spacingTop=2;" value="send_email()&#xa;send_sms()&#xa;push_notify()&#xa;notify_broker()&#xa;create_task()" vertex="1">
+          <mxGeometry height="75" width="145" x="1048" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp7" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C5CAE9;strokeColor=#3F51B5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="1220" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp7-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/ai_machine_learning/Search_Services.svg;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="1230" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp7-title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1A237E;spacingLeft=3;" value="MCP: Knowledge Base" vertex="1">
+          <mxGeometry height="20" width="115" x="1263" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp7-tools" parent="1" style="text;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;fontFamily=Courier New;spacingLeft=5;spacingTop=2;" value="search_policies()&#xa;get_guidelines()&#xa;fraud_patterns()&#xa;regulatory_rules()&#xa;prompt_templates()" vertex="1">
+          <mxGeometry height="75" width="145" x="1228" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp8" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C5CAE9;strokeColor=#3F51B5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="1400" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp8-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/general/User_Resource.svg;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="1410" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp8-title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1A237E;spacingLeft=3;" value="MCP: Human-in-Loop" vertex="1">
+          <mxGeometry height="20" width="115" x="1443" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp8-tools" parent="1" style="text;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;fontFamily=Courier New;spacingLeft=5;spacingTop=2;" value="request_approval()&#xa;assign_adjuster()&#xa;escalate_siu()&#xa;get_decision()&#xa;log_override()" vertex="1">
+          <mxGeometry height="75" width="145" x="1408" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp9" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C5CAE9;strokeColor=#3F51B5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="1580" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp9-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/management_governance/Monitor.svg;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="1590" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp9-title" parent="1" style="text;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1A237E;spacingLeft=3;" value="MCP: Observability" vertex="1">
+          <mxGeometry height="20" width="110" x="1623" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp9-tools" parent="1" style="text;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;fontFamily=Courier New;spacingLeft=5;spacingTop=2;" value="log_decision()&#xa;track_metric()&#xa;trace_agent()&#xa;alert_anomaly()&#xa;report_latency()" vertex="1">
+          <mxGeometry height="75" width="145" x="1588" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="hub-mcp-lbl" parent="1" style="text;align=center;verticalAlign=middle;fontSize=9;fontStyle=3;fontColor=#283593;" value="MCP Tool Calls" vertex="1">
+          <mxGeometry height="28" width="100" x="688" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="backend-zone" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#ECEFF1;strokeColor=#607D8B;strokeWidth=2;arcSize=3;" value="" vertex="1">
+          <mxGeometry height="180" width="1520" x="220" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="backend-title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#37474F;" value="BACKEND SERVICES (Connected via MCP Servers)" vertex="1">
+          <mxGeometry height="20" width="350" x="600" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="dc1-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/databases/SQL_Database.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontStyle=1;fontColor=#4472C4;" value="Duck Creek&#xa;Claims" vertex="1">
+          <mxGeometry height="45" width="45" x="1553" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="dc2-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/databases/SQL_Database.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontStyle=1;fontColor=#4472C4;" value="Duck Creek&#xa;Policy" vertex="1">
+          <mxGeometry height="45" width="45" x="270" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="dc3-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/databases/SQL_Database.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontStyle=1;fontColor=#4472C4;" value="Duck Creek&#xa;Billing" vertex="1">
+          <mxGeometry height="45" width="45" x="380" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="be-docintel" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/ai_machine_learning/Cognitive_Services.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontColor=#0078D4;" value="Document&#xa;Intelligence" vertex="1">
+          <mxGeometry height="45" width="45" x="500" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="be-blob" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/storage/Storage_Accounts.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontColor=#0078D4;" value="Blob&#xa;Storage" vertex="1">
+          <mxGeometry height="45" width="45" x="610" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="be-cosmos" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/databases/Azure_Cosmos_DB.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontColor=#0078D4;" value="Cosmos DB" vertex="1">
+          <mxGeometry height="45" width="45" x="720" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="be-sql" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/databases/SQL_Database.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontColor=#0078D4;" value="SQL Database" vertex="1">
+          <mxGeometry height="45" width="45" x="830" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="be-redis" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/databases/Cache_Redis.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontColor=#0078D4;" value="Redis Cache" vertex="1">
+          <mxGeometry height="45" width="45" x="940" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="be-ext" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/general/Globe.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontColor=#b85450;" value="External APIs&#xa;(3rd Party)" vertex="1">
+          <mxGeometry height="45" width="45" x="1055" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="be-appins" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/devops/Application_Insights.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontColor=#388E3C;" value="App Insights" vertex="1">
+          <mxGeometry height="45" width="45" x="1180" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="be-log" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/analytics/Log_Analytics_Workspaces.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontColor=#388E3C;" value="Log Analytics" vertex="1">
+          <mxGeometry height="45" width="45" x="1307.5" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="be-monitor" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/management_governance/Monitor.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;fontSize=9;fontColor=#388E3C;" value="Azure Monitor" vertex="1">
+          <mxGeometry height="45" width="45" x="1440" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-be" edge="1" parent="1" source="mcp-zone" style="exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#607D8B;strokeWidth=2.5;endArrow=block;endFill=1;" target="backend-zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mcp-be-lbl" parent="1" style="text;align=center;verticalAlign=middle;fontSize=9;fontStyle=2;fontColor=#607D8B;" value="Execute against backends" vertex="1">
+          <mxGeometry height="15" width="130" x="890" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-box" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#FCE4EC;strokeColor=#C62828;strokeWidth=2;arcSize=8;" value="" vertex="1">
+          <mxGeometry height="250" width="230" x="1300" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#B71C1C;" value="SECURITY and IDENTITY" vertex="1">
+          <mxGeometry height="20" width="210" x="1307.5" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-entra-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/identity/Azure_Active_Directory.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=9;spacingLeft=5;" value="Microsoft Entra ID&#xa;SSO | MFA | RBAC" vertex="1">
+          <mxGeometry height="40" width="40" x="1333" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-kv-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/security/Key_Vaults.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=9;spacingLeft=5;" value="Azure Key Vault&#xa;Secrets | Certs | Keys" vertex="1">
+          <mxGeometry height="40" width="40" x="1333" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-net-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/networking/Virtual_Networks.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=9;spacingLeft=5;" value="VNet + Private Endpoints&#xa;WAF | DDoS | NSG" vertex="1">
+          <mxGeometry height="40" width="40" x="1333" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-cond-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/identity/Managed_Identities.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=9;spacingLeft=5;" value="Conditional Access&#xa;Managed Identities" vertex="1">
+          <mxGeometry height="40" width="40" x="1333" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="mon-box" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;arcSize=8;" value="" vertex="1">
+          <mxGeometry height="200" width="212.5" x="1307.5" y="448" as="geometry" />
+        </mxCell>
+        <mxCell id="mon-title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#1B5E20;" value="OBSERVABILITY" vertex="1">
+          <mxGeometry height="20" width="150" x="1360" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="mon-ai-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/devops/Application_Insights.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=9;spacingLeft=5;" value="Application Insights&#xa;Distributed Tracing" vertex="1">
+          <mxGeometry height="40" width="40" x="1320" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="mon-log-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/analytics/Log_Analytics_Workspaces.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=9;spacingLeft=5;" value="Log Analytics&#xa;KQL | Audit | Compliance" vertex="1">
+          <mxGeometry height="40" width="40" x="1320" y="537" as="geometry" />
+        </mxCell>
+        <mxCell id="mon-alert-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/management_governance/Monitor.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=9;spacingLeft=5;" value="Azure Monitor&#xa;Alerts | Dashboards" vertex="1">
+          <mxGeometry height="40" width="40" x="1320" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="devops-box" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;arcSize=8;" value="" vertex="1">
+          <mxGeometry height="160" width="220" x="1560" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="devops-title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#BF360C;" value="DEVOPS and MLOPS" vertex="1">
+          <mxGeometry height="20" width="150" x="1620" y="343" as="geometry" />
+        </mxCell>
+        <mxCell id="devops-ci-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/devops/Azure_DevOps.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=9;spacingLeft=5;" value="Azure DevOps&#xa;CI/CD | Git | Gates" vertex="1">
+          <mxGeometry height="40" width="40" x="1580" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="devops-ml-icon" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/ai_machine_learning/Machine_Learning.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=9;spacingLeft=5;" value="MLOps Pipeline&#xa;Versioning | A/B | Retrain" vertex="1">
+          <mxGeometry height="40" width="40" x="1580" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-zone" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#FFF8E1;strokeColor=#F57F17;strokeWidth=2;arcSize=5;" value="" vertex="1">
+          <mxGeometry height="160" width="850" x="120" y="1350" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#E65100;" value="HUMAN-IN-THE-LOOP (Agent Escalation Path)" vertex="1">
+          <mxGeometry height="20" width="300" x="300" y="1358" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-fast" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C8E6C9;strokeColor=#388E3C;fontSize=9;fontStyle=1;align=center;" value="FAST TRACK&#xa;(Auto-STP)&#xa;Agent end-to-end" vertex="1">
+          <mxGeometry height="55" width="110" x="140" y="1395" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-std" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#F57F17;fontSize=9;fontStyle=1;align=center;" value="STANDARD&#xa;Adjuster reviews&#xa;Agent recommends" vertex="1">
+          <mxGeometry height="55" width="120" x="275" y="1395" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-complex" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#F57F17;fontSize=9;fontStyle=1;align=center;" value="COMPLEX&#xa;Sr. Adjuster&#xa;Agent assists" vertex="1">
+          <mxGeometry height="55" width="110" x="420" y="1395" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-siu" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=9;fontStyle=1;align=center;" value="SIU INVESTIGATE&#xa;Agent flags fraud&#xa;Human decides" vertex="1">
+          <mxGeometry height="55" width="120" x="555" y="1395" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-override" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#FFE0B2;strokeColor=#E65100;fontSize=9;fontStyle=1;align=center;" value="OVERRIDE&#xa;Human overrides AI&#xa;Logged + audited" vertex="1">
+          <mxGeometry height="55" width="120" x="700" y="1395" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-user" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=img/lib/azure2/general/User_Resource.svg;" value="" vertex="1">
+          <mxGeometry height="45" width="45" x="850" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-user-lbl" parent="1" style="text;align=center;verticalAlign=top;fontSize=9;fontStyle=0;" value="Adjuster /&#xa;SIU / Admin" vertex="1">
+          <mxGeometry height="25" width="70" x="838" y="1450" as="geometry" />
+        </mxCell>
+        <mxCell id="output-zone" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#E1D5E7;strokeColor=#6A1B9A;strokeWidth=2;arcSize=5;" value="" vertex="1">
+          <mxGeometry height="160" width="480" x="1020" y="1350" as="geometry" />
+        </mxCell>
+        <mxCell id="output-title" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#4A148C;" value="CLAIM OUTPUT (Duck Creek)" vertex="1">
+          <mxGeometry height="20" width="250" x="1120" y="1358" as="geometry" />
+        </mxCell>
+        <mxCell id="out-create" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#4472C4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" value="Claim Created&#xa;(AI scores + triage)" vertex="1">
+          <mxGeometry height="45" width="120" x="1040" y="1395" as="geometry" />
+        </mxCell>
+        <mxCell id="out-assign" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#4472C4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" value="Assigned&#xa;(Skill + LOB match)" vertex="1">
+          <mxGeometry height="45" width="120" x="1180" y="1395" as="geometry" />
+        </mxCell>
+        <mxCell id="out-notify" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#4472C4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" value="Notified&#xa;(Customer/Broker)" vertex="1">
+          <mxGeometry height="45" width="120" x="1320" y="1395" as="geometry" />
+        </mxCell>
+        <mxCell id="out-audit" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C8E6C9;strokeColor=#388E3C;fontSize=9;fontStyle=1;" value="Full Audit Trail&#xa;(Explainable AI)" vertex="1">
+          <mxGeometry height="35" width="130" x="1100" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="out-trace" parent="1" style="rounded=1;whiteSpace=wrap;fillColor=#C8E6C9;strokeColor=#388E3C;fontSize=9;fontStyle=1;" value="Agent Trace&#xa;(Full reasoning chain)" vertex="1">
+          <mxGeometry height="35" width="140" x="1260" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="hitl-out" edge="1" parent="1" source="hitl-zone" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#6A1B9A;strokeWidth=2.5;endArrow=block;endFill=1;" target="output-zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="be-hitl" edge="1" parent="1" source="backend-zone" style="exitX=0.3;exitY=1;entryX=0.5;entryY=0;strokeColor=#F57F17;strokeWidth=2;endArrow=block;endFill=1;dashed=1;" target="hitl-zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="be-out" edge="1" parent="1" source="backend-zone" style="exitX=0.7;exitY=1;entryX=0.5;entryY=0;strokeColor=#6A1B9A;strokeWidth=2;endArrow=block;endFill=1;" target="output-zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R5BHrZDW3sGKMkdFHgQ--3" edge="1" parent="1" source="core-hub" style="endArrow=classic;html=1;rounded=0;exitX=0.495;exitY=1.002;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.387;entryY=-0.009;entryDx=0;entryDy=0;entryPerimeter=0;" target="mcp-zone" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="775" y="800" as="sourcePoint" />
+            <mxPoint x="825" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R5BHrZDW3sGKMkdFHgQ--5" edge="1" parent="1" source="gateway-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.002;entryY=0.624;entryDx=0;entryDy=0;entryPerimeter=0;" target="core-hub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

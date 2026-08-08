@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claims Triage Center</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+.wrap{max-width:1500px;margin:0 auto;padding:22px 26px 40px;}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;}
+.title{font-size:13px;font-weight:700;letter-spacing:.14em;color:#334155;}
+.upd{font-size:13px;color:var(--muted);}
+.upd .dot{display:inline-block;width:8px;height:8px;border-radius:50%;
+ background:#10b981;margin-right:6px;vertical-align:middle;}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:14px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:18px 20px;box-shadow:0 1px 2px rgba(16,24,40,.04);}
+.kpi .klbl{font-size:11.5px;font-weight:600;letter-spacing:.08em;color:var(--muted);
+ text-transform:uppercase;margin-bottom:10px;}
+.kpi .kval{font-size:30px;font-weight:700;line-height:1;}
+.sec{display:flex;align-items:baseline;gap:12px;margin:22px 2px 12px;}
+.sec h2{font-size:12.5px;font-weight:700;letter-spacing:.14em;color:#334155;margin:0;
+ text-transform:uppercase;}
+.sec p{margin:0;font-size:13px;color:var(--muted);}
+.flow{display:grid;grid-template-columns:2.1fr 1fr;gap:16px;}
+.panel h3{margin:0 0 2px;font-size:17px;font-weight:700;}
+.panel .psub{margin:0 0 14px;font-size:13px;color:var(--muted);}
+.sankey{width:100%;height:auto;}
+.sankey .stage{font-size:11px;font-weight:600;letter-spacing:.12em;fill:#94a3b8;}
+.sankey .nlbl{font-size:12.5px;font-weight:600;fill:#1e293b;}
+.sankey .nval{font-size:11px;fill:#94a3b8;}
+.sankey .lnk{transition:fill-opacity .15s;}
+.sankey .lnk:hover{fill-opacity:.42;}
+.donutwrap{display:flex;flex-direction:column;align-items:center;}
+.donut{width:230px;height:auto;}
+.donut .dnum{font-size:30px;font-weight:700;fill:#0f172a;}
+.donut .dsub{font-size:12px;fill:#94a3b8;}
+.legend{width:100%;margin-top:8px;}
+.lg{display:flex;align-items:center;padding:7px 4px;border-top:1px solid var(--line);}
+.lg .dot{width:10px;height:10px;border-radius:50%;margin-right:10px;}
+.lg .lname{font-size:13px;font-weight:600;color:#334155;}
+.lg .lval{margin-left:auto;font-size:14px;font-weight:700;}
+.foot{margin-top:24px;font-size:11.5px;color:#94a3b8;}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,1fr);}
+ .flow{grid-template-columns:1fr;}}
+</style></head>
+<body><div class="wrap">
+
+<div class="top">
+  <div class="title">CLAIMS TRIAGE CENTER &nbsp;&middot;&nbsp; COMMERCIAL PROPERTY</div>
+  <div class="upd"><span class="dot"></span>Updated 2m ago</div>
+</div>
+
+<div class="grid"><div class="card kpi"><div class="klbl">&#9636;&nbsp; CLAIMS MTD</div><div class="kval" style="color:#111827">312</div></div><div class="card kpi"><div class="klbl">&#9201;&nbsp; FAST-TRACK RATE</div><div class="kval" style="color:#10b981">30.4%</div></div><div class="card kpi"><div class="klbl">&#9201;&nbsp; AVG TRIAGE TIME</div><div class="kval" style="color:#111827">6.1h</div></div><div class="card kpi"><div class="klbl">$&nbsp; EXPOSURE PIPELINE</div><div class="kval" style="color:#111827">$48.2M</div></div><div class="card kpi"><div class="klbl">&#9650;&nbsp; AVG PRIORITY SCORE</div><div class="kval" style="color:#111827">44.7</div></div><div class="card kpi"><div class="klbl">?&nbsp; OPEN RFIS</div><div class="kval" style="color:#b45309">42</div></div></div>
+
+<div class="sec"><h2>Pipeline Flow</h2>
+ <p>Where claims are right now and how they move through triage</p></div>
+
+<div class="flow">
+  <div class="card panel">
+    <h3>Triage Throughput</h3>
+    <p class="psub">Intake &rarr; AI scoring &rarr; complexity-tier disposition</p>
+    <svg viewBox="0 0 900 380" class="sankey" xmlns="http://www.w3.org/2000/svg"><text x="44" y="12" text-anchor="start" class="stage">INTAKE</text><text x="458" y="12" text-anchor="middle" class="stage">SCORING</text><text x="856" y="12" text-anchor="end" class="stage">DISPOSITION</text><path class="lnk" d="M 57.0,50.8 C 251.0,50.8 251.0,43.8 445.0,43.8 L 445.0,276.0 C 251.0,276.0 251.0,283.0 57.0,283.0 Z" fill="#6366f1" fill-opacity="0.22"><title>Claims Ingested → Scored: 270</title></path><path class="lnk" d="M 57.0,283.0 C 251.0,283.0 251.0,290.0 445.0,290.0 L 445.0,326.2 C 251.0,326.2 251.0,319.2 57.0,319.2 Z" fill="#f59e0b" fill-opacity="0.22"><title>Claims Ingested → RFI Pending: 42</title></path><path class="lnk" d="M 458.0,43.8 C 650.5,43.8 650.5,22.8 843.0,22.8 L 843.0,104.5 C 650.5,104.5 650.5,125.5 458.0,125.5 Z" fill="#10b981" fill-opacity="0.22"><title>Scored → Fast-Track: 95</title></path><path class="lnk" d="M 458.0,125.5 C 650.5,125.5 650.5,118.5 843.0,118.5 L 843.0,213.1 C 650.5,213.1 650.5,220.1 458.0,220.1 Z" fill="#3b82f6" fill-opacity="0.22"><title>Scored → Standard: 110</title></path><path class="lnk" d="M 458.0,220.1 C 650.5,220.1 650.5,227.1 843.0,227.1 L 843.0,267.6 C 650.5,267.6 650.5,260.6 458.0,260.6 Z" fill="#fb923c" fill-opacity="0.22"><title>Scored → Complex: 47</title></path><path class="lnk" d="M 458.0,260.6 C 650.5,260.6 650.5,281.6 843.0,281.6 L 843.0,297.0 C 650.5,297.0 650.5,276.0 458.0,276.0 Z" fill="#ef4444" fill-opacity="0.22"><title>Scored → Investigation / SIU: 18</title></path><path class="lnk" d="M 458.0,290.0 C 650.5,290.0 650.5,311.0 843.0,311.0 L 843.0,347.2 C 650.5,347.2 650.5,326.2 458.0,326.2 Z" fill="#fbbf24" fill-opacity="0.22"><title>RFI Pending → Awaiting Info: 42</title></path><rect x="44.0" y="50.8" width="13" height="268.3" rx="3" fill="#4f46e5"><title>Claims Ingested: 312</title></rect><text x="65.0" y="183.0" text-anchor="start" class="nlbl">Claims Ingested</text><text x="65.0" y="198.0" text-anchor="start" class="nval">312</text><rect x="445.0" y="43.8" width="13" height="232.2" rx="3" fill="#6366f1"><title>Scored: 270</title></rect><text x="466.0" y="157.9" text-anchor="start" class="nlbl">Scored</text><text x="466.0" y="172.9" text-anchor="start" class="nval">270</text><rect x="445.0" y="290.0" width="13" height="36.1" rx="3" fill="#f59e0b"><title>RFI Pending: 42</title></rect><text x="466.0" y="306.1" text-anchor="start" class="nlbl">RFI Pending</text><text x="466.0" y="321.1" text-anchor="start" class="nval">42</text><rect x="843.0" y="22.8" width="13" height="81.7" rx="3" fill="#10b981"><title>Fast-Track: 95</title></rect><text x="835.0" y="61.7" text-anchor="end" class="nlbl">Fast-Track</text><text x="835.0" y="76.7" text-anchor="end" class="nval">95</text><rect x="843.0" y="118.5" width="13" height="94.6" rx="3" fill="#3b82f6"><title>Standard: 110</title></rect><text x="835.0" y="163.8" text-anchor="end" class="nlbl">Standard</text><text x="835.0" y="178.8" text-anchor="end" class="nval">110</text><rect x="843.0" y="227.1" width="13" height="40.4" rx="3" fill="#fb923c"><title>Complex: 47</title></rect><text x="835.0" y="245.3" text-anchor="end" class="nlbl">Complex</text><text x="835.0" y="260.4" text-anchor="end" class="nval">47</text><rect x="843.0" y="281.6" width="13" height="15.5" rx="3" fill="#ef4444"><title>Investigation / SIU: 18</title></rect><text x="835.0" y="287.3" text-anchor="end" class="nlbl">Investigation / SIU</text><text x="835.0" y="302.3" text-anchor="end" class="nval">18</text><rect x="843.0" y="311.0" width="13" height="36.1" rx="3" fill="#fbbf24"><title>Awaiting Info: 42</title></rect><text x="835.0" y="327.1" text-anchor="end" class="nlbl">Awaiting Info</text><text x="835.0" y="342.1" text-anchor="end" class="nval">42</text></svg>
+  </div>
+  <div class="card panel">
+    <h3>Current Load by Status</h3>
+    <p class="psub">Lifecycle state of claims in the queue</p>
+    <div class="donutwrap"><svg viewBox="0 0 260 240" class="donut" xmlns="http://www.w3.org/2000/svg"><path d="M 131.2,24.0 A 96,96 0 0 1 159.3,28.6 L 148.3,62.9 A 60,60 0 0 0 130.7,60.0 Z" fill="#a78bfa"><title>RECEIVED: 16</title></path><path d="M 161.5,29.3 A 96,96 0 0 1 213.7,167.0 L 182.3,149.3 A 60,60 0 0 0 149.7,63.3 Z" fill="#f59e0b"><title>IN_TRIAGE: 88</title></path><path d="M 212.5,169.0 A 96,96 0 0 1 150.4,213.8 L 142.7,178.6 A 60,60 0 0 0 181.6,150.6 Z" fill="#ef4444"><title>PENDING_RFI: 42</title></path><path d="M 148.0,214.3 A 96,96 0 0 1 37.1,144.1 L 71.9,135.1 A 60,60 0 0 0 141.3,178.9 Z" fill="#3b82f6"><title>SCORED: 76</title></path><path d="M 36.5,141.8 A 96,96 0 0 1 128.8,24.0 L 129.3,60.0 A 60,60 0 0 0 71.6,133.6 Z" fill="#10b981"><title>ROUTED: 90</title></path><text x="130" y="116" text-anchor="middle" class="dnum">312</text><text x="130" y="136" text-anchor="middle" class="dsub">in load</text></svg>
+      <div class="legend"><div class="lg"><span class="dot" style="background:#a78bfa"></span><span class="lname">RECEIVED</span><span class="lval">16</span></div><div class="lg"><span class="dot" style="background:#f59e0b"></span><span class="lname">IN_TRIAGE</span><span class="lval">88</span></div><div class="lg"><span class="dot" style="background:#ef4444"></span><span class="lname">PENDING_RFI</span><span class="lval">42</span></div><div class="lg"><span class="dot" style="background:#3b82f6"></span><span class="lname">SCORED</span><span class="lval">76</span></div><div class="lg"><span class="dot" style="background:#10b981"></span><span class="lname">ROUTED</span><span class="lval">90</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="foot">Figures shown are illustrative MVP sample volumes for the
+ Commercial Property claims-triage pipeline. Tiers &amp; flow stages follow the
+ canonical scoring model (SF-01&ndash;SF-11) and complexity bands
+ (Fast-Track 0&ndash;30, Standard 31&ndash;60, Complex 61&ndash;80,
+ Investigation 81&ndash;100).</div>
+
+</div></body></html>
